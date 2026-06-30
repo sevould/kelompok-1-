@@ -1,0 +1,770 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ONE JUSTITIA LAW FIRM | Corporate & Capital Counsel</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Cinzel (Serif) & Plus Jakarta Sans (Sans-Serif) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        lawfirm: {
+                            sapphireDark: '#030712', // Latar belakang utama gelap
+                            sapphireMed: '#0b1329',  // Latar belakang sekunder gelap
+                            gold: '#d4af37',         // Emas yang lebih hidup untuk aksesibilitas kontras
+                            goldLight: '#f3e5ab',    // Emas terang untuk hover
+                            textDarkMain: '#f8fafc', // Teks utama mode gelap (Sangat Kontras)
+                            textDarkMuted: '#cbd5e1',// Teks deskripsi mode gelap (Sangat Kontras)
+                            textLightMain: '#0f172a',// Teks utama mode terang
+                            textLightMuted: '#334155',// Teks deskripsi mode terang
+                            lightBg: '#f8fafc',      // Latar belakang utama terang
+                            lightCard: '#ffffff'     // Latar belakang kartu terang
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['Cinzel', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-lawfirm-lightBg dark:bg-lawfirm-sapphireDark text-lawfirm-textLightMuted dark:text-lawfirm-textDarkMuted font-sans antialiased selection:bg-lawfirm-gold selection:text-lawfirm-sapphireDark transition-colors duration-300">
+
+    <!-- SCROLL PROGRESS BAR -->
+    <div id="scroll-progress" class="fixed top-0 left-0 h-[3px] bg-gradient-to-r from-lawfirm-gold to-lawfirm-goldLight z-[60] w-0 transition-all duration-100"></div>
+
+    <!-- NAVBAR -->
+    <header class="sticky top-0 z-50 bg-lawfirm-lightBg/90 dark:bg-lawfirm-sapphireDark/90 backdrop-blur-xl border-b border-slate-200 dark:border-white/[0.08] transition-colors duration-300">
+        <div class="max-w-6xl mx-auto px-6 h-20 flex items-center justify-between">
+            <!-- Logo Monogram Minimalis -->
+            <a href="#" class="flex items-center space-x-4 group tracking-widest">
+                <div class="w-8 h-8 border border-lawfirm-gold/60 flex items-center justify-center font-serif text-lawfirm-textLightMain dark:text-lawfirm-textDarkMain text-xs group-hover:border-lawfirm-goldLight transition-all duration-500">
+                    <span class="font-bold text-lawfirm-gold group-hover:text-lawfirm-goldLight">1J</span>
+                </div>
+                <div class="leading-none border-l border-slate-300 dark:border-white/20 pl-4">
+                    <span class="font-serif font-semibold text-xs text-lawfirm-textLightMain dark:text-lawfirm-textDarkMain block tracking-[0.2em]">ONE JUSTITIA</span>
+                    <span class="font-sans text-[8px] text-lawfirm-gold uppercase font-bold mt-1 block tracking-[0.3em]">COUNSEL</span>
+                </div>
+            </a>
+
+            <!-- Navigasi Utama -->
+            <div class="hidden md:flex items-center space-x-6">
+                <nav class="flex items-center space-x-6 text-[11px] uppercase tracking-[0.2em] font-semibold">
+                    <a href="#keahlian" data-lang="nav-expertise" class="text-lawfirm-textLightMuted hover:text-lawfirm-textLightMain dark:text-lawfirm-textDarkMuted dark:hover:text-lawfirm-textDarkMain transition-colors duration-300">Keahlian</a>
+                    <a href="#tim" data-lang="nav-team" class="text-lawfirm-textLightMuted hover:text-lawfirm-textLightMain dark:text-lawfirm-textDarkMuted dark:hover:text-lawfirm-textDarkMain transition-colors duration-300">Tim Kami</a>
+                    <a href="#partnership" data-lang="nav-partnership" class="text-lawfirm-textLightMuted hover:text-lawfirm-textLightMain dark:text-lawfirm-textDarkMuted dark:hover:text-lawfirm-textDarkMain transition-colors duration-300">Kemitraan</a>
+                    <a href="#kontak" data-lang="nav-contact" class="text-lawfirm-textLightMuted hover:text-lawfirm-textLightMain dark:text-lawfirm-textDarkMuted dark:hover:text-lawfirm-textDarkMain transition-colors duration-300">Kontak</a>
+                    <a href="#kontak" data-lang="nav-consult" class="border-2 border-lawfirm-gold text-lawfirm-gold px-4 py-2 bg-lawfirm-gold/5 hover:bg-lawfirm-gold hover:text-lawfirm-sapphireDark dark:hover:text-lawfirm-sapphireDark font-bold transition-all duration-300">
+                        Privat Konsultasi
+                    </a>
+                </nav>
+
+                <div class="flex items-center space-x-2 border-l border-slate-300 dark:border-white/20 pl-4">
+                    <!-- Toggle Bahasa Desktop -->
+                    <button id="lang-toggle" class="text-[10px] tracking-widest uppercase border border-slate-300 dark:border-white/20 bg-slate-200/50 dark:bg-white/[0.05] px-2.5 py-1.5 text-lawfirm-textLightMain dark:text-lawfirm-textDarkMain hover:text-lawfirm-gold dark:hover:text-lawfirm-gold focus:outline-none transition-all font-bold">
+                        EN
+                    </button>
+                    <!-- Toggle Mode Terang/Gelap Desktop -->
+                    <button id="theme-toggle" class="text-lawfirm-textLightMuted dark:text-lawfirm-textDarkMuted hover:text-lawfirm-gold dark:hover:text-lawfirm-goldLight focus:outline-none text-sm p-2 border border-slate-300 dark:border-white/20 bg-slate-200/50 dark:bg-white/[0.05] transition-all duration-300" aria-label="Toggle Theme">
+                        <i id="theme-icon" class="fa-solid fa-moon"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Bagian Kanan Mobile (Menu + Toggle) -->
+            <div class="flex items-center space-x-2 md:hidden">
+                <!-- Toggle Bahasa Mobile -->
+                <button id="lang-toggle-mobile" class="text-[9px] font-bold border border-slate-300 dark:border-white/20 bg-slate-200/50 dark:bg-white/[0.05] px-2 py-1 text-lawfirm-textLightMain dark:text-lawfirm-textDarkMain">
+                    EN
+                </button>
+                <!-- Toggle Mode Terang/Gelap Mobile -->
+                <button id="theme-toggle-mobile" class="text-lawfirm-textLightMuted dark:text-lawfirm-textDarkMuted text-xs p-2 border border-slate-300 dark:border-white/20 bg-slate-200/50 dark:bg-white/[0.05]" aria-label="Toggle Theme">
+                    <i id="theme-icon-mobile" class="fa-solid fa-moon"></i>
+                </button>
+                <!-- Tombol Mobile Menu -->
+                <button id="menu-btn" class="text-lawfirm-textLightMain dark:text-lawfirm-textDarkMain focus:outline-none text-[11px] uppercase tracking-widest font-bold flex items-center gap-2 border border-slate-300 dark:border-white/20 px-3 py-1.5 bg-slate-200/50 dark:bg-white/[0.05]">
+                    <span id="menu-text-span" data-lang="menu-text">Menu</span> <i class="fa-solid fa-bars text-lawfirm-gold text-[10px]"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-lawfirm-lightCard dark:bg-lawfirm-sapphireDark border-b border-slate-200 dark:border-white/10 px-6 py-8 space-y-5 text-[11px] uppercase tracking-[0.2em] font-semibold transition-colors duration-300">
+            <a href="#keahlian" data-lang="nav-expertise" class="block text-lawfirm-textLightMuted hover:text-lawfirm-textLightMain dark:text-lawfirm-textDarkMuted dark:hover:text-lawfirm-textDarkMain">Keahlian</a>
+            <a href="#tim" data-lang="nav-team" class="block text-lawfirm-textLightMuted hover:text-lawfirm-textLightMain dark:text-lawfirm-textDarkMuted dark:hover:text-lawfirm-textDarkMain">Tim Kami</a>
+            <a href="#partnership" data-lang="nav-partnership" class="block text-lawfirm-textLightMuted hover:text-lawfirm-textLightMain dark:text-lawfirm-textDarkMuted dark:hover:text-lawfirm-textDarkMain">Kemitraan</a>
+            <a href="#kontak" data-lang="nav-contact" class="block text-lawfirm-textLightMuted hover:text-lawfirm-textLightMain dark:text-lawfirm-textDarkMuted dark:hover:text-lawfirm-textDarkMain">Kontak</a>
+            <a href="#kontak" data-lang="nav-session" class="block border-2 border-lawfirm-gold text-lawfirm-gold text-center py-3 mt-4 font-bold">Jadwalkan Sesi</a>
+        </div>
+    </header>
+
+    <!-- MAIN GRADIENT CONTAINER -->
+    <div class="bg-gradient-to-b from-transparent via-transparent to-transparent dark:from-lawfirm-sapphireDark dark:via-lawfirm-sapphireMed dark:to-lawfirm-sapphireDark transition-colors duration-300">
+
+        <!-- HERO SECTION -->
+        <section class="relative py-24 md:py-40 overflow-hidden flex items-center min-h-[85vh]">
+            <div class="absolute inset-0 z-0 opacity-[0.25] dark:opacity-[0.08] pointer-events-none flex items-center justify-center">
+                <svg width="100%" height="100%" viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" class="text-lawfirm-gold">
+                    <circle cx="400" cy="400" r="300" stroke-width="0.7" stroke-dasharray="4 4" />
+                    <circle cx="400" cy="400" r="200" stroke-width="0.7" />
+                    <path d="M 100 400 L 700 400 M 400 100 L 400 700" stroke-width="0.7" stroke-dasharray="2 2" />
+                    <polygon points="400,150 650,400 400,650 150,400" stroke-width="0.7" />
+                </svg>
+            </div>
+            
+            <div class="absolute inset-0 pointer-events-none z-10">
+                <div class="absolute top-1/4 left-1/2 -translate-x-1/2 w-[600px] h-[600px] bg-lawfirm-gold/[0.12] dark:bg-lawfirm-gold/[0.05] rounded-full blur-[140px]"></div>
+                <div class="absolute bottom-0 right-0 w-[400px] h-[400px] bg-blue-500/[0.08] dark:bg-blue-900/[0.2] rounded-full blur-[120px]"></div>
+            </div>
+
+            <div class="max-w-5xl mx-auto px-6 text-center relative z-20">
+                <p data-lang="hero-tag" class="text-lawfirm-gold text-[11px] uppercase tracking-[0.6em] font-bold mb-7">Counsel of Record</p>
+                <h1 id="hero-title" class="font-serif text-3xl sm:text-4xl md:text-5xl lg:text-6xl text-lawfirm-textLightMain dark:text-lawfirm-textDarkMain font-normal leading-[1.3] mb-9 tracking-wide transition-colors duration-300">
+                    Navigasi Hukum Presisi Tinggi Untuk <span class="italic text-lawfirm-gold font-medium font-sans">Corporate & Capital</span> Global.
+                </h1>
+                <p id="hero-desc" data-lang="hero-desc" class="text-lawfirm-textLightMuted dark:text-lawfirm-textDarkMuted text-xs sm:text-sm max-w-2xl mx-auto font-normal leading-relaxed mb-16 tracking-wide transition-colors duration-300">
+                    One Justitia menggabungkan ketajaman analisis hukum kontemporer dengan komitmen kerahasiaan mutlak untuk melindungi setiap langkah bisnis dan portofolio aset berharga Anda.
+                </p>
+                <div>
+                    <a href="#kontak" id="hero-btn" data-lang="hero-btn" class="inline-block bg-gradient-to-r from-lawfirm-gold to-lawfirm-goldLight text-lawfirm-sapphireDark font-bold px-10 py-4 text-[11px] uppercase tracking-[0.25em] transition-all duration-300 hover:scale-[1.02] hover:shadow-xl shadow-lg shadow-lawfirm-gold/20 dark:shadow-black/60">
+                        Jadwalkan Konsultasi Eksklusif
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- BIDANG KEAHLIAN & PRESTASI -->
+        <section id="keahlian" class="py-24 md:py-32 bg-slate-100/60 dark:bg-white/[0.02] border-t border-b border-slate-200 dark:border-white/[0.04]">
+            <div class="max-w-6xl mx-auto px-6">
+                <div class="mb-20">
+                    <div class="flex items-center space-x-3 mb-4">
+                        <div class="w-4 h-[1.5px] bg-lawfirm-gold"></div>
+                        <span data-lang="practice-tag" class="text-[10px] uppercase tracking-[0.3em] text-lawfirm-gold font-bold">Fokus Sektoral</span>
+                    </div>
+                    <h2 data-lang="practice-title" class="font-serif text-2xl sm:text-3xl text-lawfirm-textLightMain dark:text-lawfirm-textDarkMain font-normal tracking-wide transition-colors duration-300">Bidang Keahlian Utama & Penghargaan</h2>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Keahlian 1 -->
+                    <div class="bg-lawfirm-lightCard dark:bg-lawfirm-sapphireDark p-8 border border-slate-300 dark:border-white/[0.06] space-y-6 flex flex-col justify-between h-full group hover:border-lawfirm-gold/50 transition-all duration-300 shadow-sm">
+                        <div class="space-y-6">
+                            <div class="w-10 h-10 rounded-full border-2 border-lawfirm-gold/40 flex items-center justify-center text-lawfirm-gold font-serif text-sm font-bold group-hover:bg-lawfirm-gold/10 transition-all">I</div>
+                            <div class="space-y-3">
+                                <h3 data-lang="practice-h1" class="font-serif text-base text-lawfirm-textLightMain dark:text-lawfirm-textDarkMain font-semibold tracking-wide">Hukum Korporasi & M&A</h3>
+                                <p data-lang="practice-p1" class="text-lawfirm-textLightMuted dark:text-lawfirm-textDarkMuted text-[12px] font-normal leading-relaxed">Pendampingan restrukturisasi usaha, transaksi lintas batas, kepatuhan pasar modal, serta perlindungan tata kelola direksi.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="pt-6 border-t border-slate-200 dark:border-white/10 space-y-4">
+                            <div class="text-[10px] uppercase tracking-wider text-lawfirm-gold font-bold" data-lang="award-tag">Prestasi Terpilih:</div>
+                            <div class="space-y-3">
+                                <div class="flex items-start space-x-3">
+                                    <svg class="w-4 h-4 text-lawfirm-gold shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" d="M16.5 18.75h-9m9 0a3 3 0 0 1 3 3h-15a3 3 0 0 1 3 -3m9 0v-3.375c0-.621-.504-1.125-1.125-1.125h-6.75A1.125 1.125 0 0 0 7.5 15.375v3.375m9 0h-9M9 6h6m-6 3h6m-7.5 4.5h9M12 3v3"></path></svg>
+                                    <span data-lang="award-c1" class="text-[11px] text-lawfirm-textLightMuted dark:text-lawfirm-textDarkMuted font-medium">Top Tier Firm M&A – Asia Legal Awards 2025</span>
+                                </div>
+                                <div class="flex items-start space-x-3">
+                                    <svg class="w-4 h-4 text-lawfirm-gold shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 18 9 11.25l4.306 4.306a11.95 11.95 0 0 1 5.814-5.518l2.74-1.22m0 0-5.94-2.281m5.94 2.28-2.28 5.941"></path></svg>
+                                    <span data-lang="award-c2" class="text-[11px] text-lawfirm-textLightMuted dark:text-lawfirm-textDarkMuted font-medium">Menangani Restrukturisasi Korporat Senilai $1.2B (2024)</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Keahlian 2 -->
+                    <div class="bg-lawfirm-lightCard dark:bg-lawfirm-sapphireDark p-8 border border-slate-300 dark:border-white/[0.06] space-y-6 flex flex-col justify-between h-full group hover:border-lawfirm-gold/50 transition-all duration-300 shadow-sm">
+                        <div class="space-y-6">
+                            <div class="w-10 h-10 rounded-full border-2 border-lawfirm-gold/40 flex items-center justify-center text-lawfirm-gold font-serif text-sm font-bold group-hover:bg-lawfirm-gold/10 transition-all">II</div>
+                            <div class="space-y-3">
+                                <h3 data-lang="practice-h2" class="font-serif text-base text-lawfirm-textLightMain dark:text-lawfirm-textDarkMain font-semibold tracking-wide">Arbitrase Internasional</h3>
+                                <p data-lang="practice-p2" class="text-lawfirm-textLightMuted dark:text-lawfirm-textDarkMuted text-[12px] font-normal leading-relaxed">Resolusi sengketa dagang multi-yurisdiksi berskala besar melalui forum arbitrase dunia dengan perlindungan privasi yang ketat.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="pt-6 border-t border-slate-200 dark:border-white/10 space-y-4">
+                            <div class="text-[10px] uppercase tracking-wider text-lawfirm-gold font-bold" data-lang="award-tag">Prestasi Terpilih:</div>
+                            <div class="space-y-3">
+                                <div class="flex items-start space-x-3">
+                                    <svg class="w-4 h-4 text-lawfirm-gold shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21a9.004 9.004 0 0 0 8.716-6.747M12 21a9.004 9.004 0 0 1-8.716-6.747M12 21c2.485 0 4.5-4.03 4.5-9S14.485 3 12 3m0 18c-2.485 0-4.5-4.03-4.5-9s2.015-9 4.5-9m0 0a9.004 9.004 0 0 1 8.716 2.253M12 3a9.004 9.004 0 0 0-8.716 2.252"></path></svg>
+                                    <span data-lang="award-a1" class="text-[11px] text-lawfirm-textLightMuted dark:text-lawfirm-textDarkMuted font-medium">Firma Arbitrase Terbaik – Indonesia Law Awards 2024</span>
+                                </div>
+                                <div class="flex items-start space-x-3">
+                                    <svg class="w-4 h-4 text-lawfirm-gold shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75 11.25 15 15 9.75M21 12c0 1.268-.63 2.39-1.593 3.068a3.745 3.745 0 0 1-1.043 3.296 3.745 3.745 0 0 1-3.296 1.043A3.745 3.745 0 0 1 12 21c-1.268 0-2.39-.63-3.068-1.593a3.746 3.746 0 0 1-3.296-1.043 3.745 3.745 0 0 1-1.043-3.296A3.745 3.745 0 0 1 3 12c0-1.268.63-2.39 1.593-3.068a3.745 3.745 0 0 1 1.043-3.296 3.746 3.746 0 0 1 3.296-1.043A3.746 3.746 0 0 1 12 3c1.268 0 2.39.63 3.068 1.593a3.746 3.746 0 0 1 3.296 1.043 3.746 3.746 0 0 1 1.043 3.296A3.745 3.745 0 0 1 21 12Z"></path></svg>
+                                    <span data-lang="award-a2" class="text-[11px] text-lawfirm-textLightMuted dark:text-lawfirm-textDarkMuted font-medium">94% Kesuksesan Penyelesaian Klaim Transnasional di SIAC</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Keahlian 3 -->
+                    <div class="bg-lawfirm-lightCard dark:bg-lawfirm-sapphireDark p-8 border border-slate-300 dark:border-white/[0.06] space-y-6 flex flex-col justify-between h-full group hover:border-lawfirm-gold/50 transition-all duration-300 shadow-sm">
+                        <div class="space-y-6">
+                            <div class="w-10 h-10 rounded-full border-2 border-lawfirm-gold/40 flex items-center justify-center text-lawfirm-gold font-serif text-sm font-bold group-hover:bg-lawfirm-gold/10 transition-all">III</div>
+                            <div class="space-y-3">
+                                <h3 data-lang="practice-h3" class="font-serif text-base text-lawfirm-textLightMain dark:text-lawfirm-textDarkMain font-semibold tracking-wide">Manajemen & Proteksi Aset</h3>
+                                <p data-lang="practice-p3" class="text-lawfirm-textLightMuted dark:text-lawfirm-textDarkMuted text-[12px] font-normal leading-relaxed">Perencanaan suksesi kepemilikan bisnis keluarga, pembentukan instrumen proteksi kekayaan, serta mitigasi risiko hukum pasar keuangan.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="pt-6 border-t border-slate-200 dark:border-white/10 space-y-4">
+                            <div class="text-[10px] uppercase tracking-wider text-lawfirm-gold font-bold" data-lang="award-tag">Prestasi Terpilih:</div>
+                            <div class="space-y-3">
+                                <div class="flex items-start space-x-3">
+                                    <svg class="w-4 h-4 text-lawfirm-gold shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 0 0 6 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 0 1 6 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 0 1 6-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0 0 18 18a8.967 8.967 0 0 0-6 2.292m0-14.25v14.25"></path></svg>
+                                    <span data-lang="award-w1" class="text-[11px] text-lawfirm-textLightMuted dark:text-lawfirm-textDarkMuted font-medium">Wealth Management Advisory of the Year 2025</span>
+                                </div>
+                                <div class="flex items-start space-x-3">
+                                    <svg class="w-4 h-4 text-lawfirm-gold shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12h3.75M9 15h3.75M9 9h3.75M21 12c0 1.268-.63 2.39-1.593 3.068a3.745 3.745 0 0 1-1.043 3.296 3.745 3.745 0 0 1-3.296 1.043A3.745 3.745 0 0 1 12 21c-1.268 0-2.39-.63-3.068-1.593a3.746 3.746 0 0 1-3.296-1.043 3.745 3.745 0 0 1-1.043-3.296A3.745 3.745 0 0 1 3 12c0-1.268.63-2.39 1.593-3.068a3.745 3.745 0 0 1 1.043-3.296 3.746 3.746 0 0 1 3.296-1.043A3.746 3.746 0 0 1 12 3c1.268 0 2.39.63 3.068 1.593a3.746 3.746 0 0 1 3.296 1.043 3.746 3.746 0 0 1 1.043 3.296A3.745 3.745 0 0 1 21 12Z"></path></svg>
+                                    <span data-lang="award-w2" class="text-[11px] text-lawfirm-textLightMuted dark:text-lawfirm-textDarkMuted font-medium">Melindungi &gt;$3B Total Aset Korporat & Family Office</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TIM ADVOKAT -->
+        <section id="tim" class="py-24 md:py-32">
+            <div class="max-w-6xl mx-auto px-6">
+                <div class="mb-16">
+                    <div class="flex items-center space-x-3 mb-4">
+                        <div class="w-4 h-[1.5px] bg-lawfirm-gold"></div>
+                        <span data-lang="team-tag" class="text-[10px] uppercase tracking-[0.3em] text-lawfirm-gold font-bold">Struktur Dewan Hukum</span>
+                    </div>
+                    <h2 data-lang="team-title" class="font-serif text-2xl sm:text-3xl text-lawfirm-textLightMain dark:text-lawfirm-textDarkMain font-normal tracking-wide transition-colors duration-300">Penasihat & Partner Utama</h2>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-6 gap-y-10">
+                    <!-- Partner 1 -->
+                    <div class="bg-lawfirm-lightCard dark:bg-white/[0.03] border border-slate-300 dark:border-white/[0.08] p-6 group hover:border-lawfirm-gold/50 transition-all duration-300 shadow-sm flex flex-col items-center text-center">
+                        <div class="w-24 h-24 rounded-full mb-6 bg-gradient-to-br from-lawfirm-sapphireMed to-lawfirm-sapphireDark border-2 border-lawfirm-gold flex items-center justify-center text-lawfirm-gold font-serif text-xl font-medium tracking-wider group-hover:scale-105 transition-all select-none">
+                            MI
+                        </div>
+                        <div class="flex-grow">
+                            <h3 class="font-serif text-base text-lawfirm-textLightMain dark:text-lawfirm-textDarkMain font-semibold tracking-wide">Muhammad Irsal, LL.M.</h3>
+                            <p data-lang="team-r1" class="text-lawfirm-gold text-[9px] uppercase tracking-[0.2em] font-bold mt-2 mb-4">Senior Managing Partner</p>
+                            <p data-lang="team-d1" class="text-lawfirm-textLightMuted dark:text-lawfirm-textDarkMuted text-[12px] font-normal leading-relaxed">Alumni Harvard Law School dengan pengalaman 25 tahun mengomandoi kasus sengketa komersial bernilai tinggi.</p>
+                        </div>
+                    </div>
+                    <!-- Partner 2 -->
+                    <div class="bg-lawfirm-lightCard dark:bg-white/[0.03] border border-slate-300 dark:border-white/[0.08] p-6 group hover:border-lawfirm-gold/50 transition-all duration-300 shadow-sm flex flex-col items-center text-center">
+                        <div class="w-24 h-24 rounded-full mb-6 bg-gradient-to-br from-lawfirm-sapphireMed to-lawfirm-sapphireDark border-2 border-lawfirm-gold flex items-center justify-center text-lawfirm-gold font-serif text-xl font-medium tracking-wider group-hover:scale-105 transition-all select-none">
+                            GA
+                        </div>
+                        <div class="flex-grow">
+                            <h3 class="font-serif text-base text-lawfirm-textLightMain dark:text-lawfirm-textDarkMain font-semibold tracking-wide">Dr. Galang Arkananta</h3>
+                            <p data-lang="team-r2" class="text-lawfirm-gold text-[9px] uppercase tracking-[0.2em] font-bold mt-2 mb-4">Senior Partner – Arbitrase</p>
+                            <p data-lang="team-d2" class="text-lawfirm-textLightMuted dark:text-lawfirm-textDarkMuted text-[12px] font-normal leading-relaxed">Spesialisasi mutlak pada penyelesaian klaim investasi transnasional dan negosiasi konfidensial internasional.</p>
+                        </div>
+                    </div>
+                    <!-- Partner 3 -->
+                    <div class="bg-lawfirm-lightCard dark:bg-white/[0.03] border border-slate-300 dark:border-white/[0.08] p-6 group hover:border-lawfirm-gold/50 transition-all duration-300 shadow-sm flex flex-col items-center text-center">
+                        <div class="w-24 h-24 rounded-full mb-6 bg-gradient-to-br from-lawfirm-sapphireMed to-lawfirm-sapphireDark border-2 border-lawfirm-gold flex items-center justify-center text-lawfirm-gold font-serif text-xl font-medium tracking-wider group-hover:scale-105 transition-all select-none">
+                            AU
+                        </div>
+                        <div class="flex-grow">
+                            <h3 class="font-serif text-base text-lawfirm-textLightMain dark:text-lawfirm-textDarkMain font-semibold tracking-wide">Abu Ali Usman, M.H.</h3>
+                            <p data-lang="team-r3" class="text-lawfirm-gold text-[9px] uppercase tracking-[0.2em] font-bold mt-2 mb-4">Penasihat Regulasi</p>
+                            <p data-lang="team-d3" class="text-lawfirm-textLightMuted dark:text-lawfirm-textDarkMuted text-[12px] font-normal leading-relaxed">Penasihat regulasi pasar modal dan perbankan, membantu restrukturisasi pendanaan ekuitas korporat global.</p>
+                        </div>
+                    </div>
+                    <!-- Partner 4 -->
+                    <div class="bg-lawfirm-lightCard dark:bg-white/[0.03] border border-slate-300 dark:border-white/[0.08] p-6 group hover:border-lawfirm-gold/50 transition-all duration-300 shadow-sm flex flex-col items-center text-center">
+                        <div class="w-24 h-24 rounded-full mb-6 bg-gradient-to-br from-lawfirm-sapphireMed to-lawfirm-sapphireDark border-2 border-lawfirm-gold flex items-center justify-center text-lawfirm-gold font-serif text-xl font-medium tracking-wider group-hover:scale-105 transition-all select-none">
+                            HMD
+                        </div>
+                        <div class="flex-grow">
+                            <h3 class="font-serif text-base text-lawfirm-textLightMain dark:text-lawfirm-textDarkMain font-semibold tracking-wide">Helena Mashayu Dewi, J.D.</h3>
+                            <p data-lang="team-r4" class="text-lawfirm-gold text-[9px] uppercase tracking-[0.2em] font-bold mt-2 mb-4">International Counsel</p>
+                            <p data-lang="team-d4" class="text-lawfirm-textLightMuted dark:text-lawfirm-textDarkMuted text-[12px] font-normal leading-relaxed">Pakar hukum transaksi lintas batas (M&A) dengan spesialisasi kepatuhan korporasi di pasar Asia-Pasifik.</p>
+                        </div>
+                    </div>
+                    <!-- Partner 5 -->
+                    <div class="bg-lawfirm-lightCard dark:bg-white/[0.03] border border-slate-300 dark:border-white/[0.08] p-6 group hover:border-lawfirm-gold/50 transition-all duration-300 shadow-sm flex flex-col items-center text-center">
+                        <div class="w-24 h-24 rounded-full mb-6 bg-gradient-to-br from-lawfirm-sapphireMed to-lawfirm-sapphireDark border-2 border-lawfirm-gold flex items-center justify-center text-lawfirm-gold font-serif text-xl font-medium tracking-wider group-hover:scale-105 transition-all select-none">
+                            ISL
+                        </div>
+                        <div class="flex-grow">
+                            <h3 class="font-serif text-base text-lawfirm-textLightMain dark:text-lawfirm-textDarkMain font-semibold tracking-wide">Ilma Sofia Lindung, LL.M.</h3>
+                            <p data-lang="team-r5" class="text-lawfirm-gold text-[9px] uppercase tracking-[0.2em] font-bold mt-2 mb-4">Partner – Restrukturisasi & Pajak</p>
+                            <p data-lang="team-d5" class="text-lawfirm-textLightMuted dark:text-lawfirm-textDarkMuted text-[12px] font-normal leading-relaxed">Ahli dalam manajemen risiko perpajakan korporasi berskala besar serta kepailitan lintas yurisdiksi.</p>
+                        </div>
+                    </div>
+                    <!-- Partner 6 -->
+                    <div class="bg-lawfirm-lightCard dark:bg-white/[0.03] border border-slate-300 dark:border-white/[0.08] p-6 group hover:border-lawfirm-gold/50 transition-all duration-300 shadow-sm flex flex-col items-center text-center">
+                        <div class="w-24 h-24 rounded-full mb-6 bg-gradient-to-br from-lawfirm-sapphireMed to-lawfirm-sapphireDark border-2 border-lawfirm-gold flex items-center justify-center text-lawfirm-gold font-serif text-xl font-medium tracking-wider group-hover:scale-105 transition-all select-none">
+                            TM
+                        </div>
+                        <div class="flex-grow">
+                            <h3 class="font-serif text-base text-lawfirm-textLightMain dark:text-lawfirm-textDarkMain font-semibold tracking-wide">Tia Ma`rifatul, M.B.A.</h3>
+                            <p data-lang="team-r6" class="text-lawfirm-gold text-[9px] uppercase tracking-[0.2em] font-bold mt-2 mb-4">Senior Capital Advisor</p>
+                            <p data-lang="team-d6" class="text-lawfirm-textLightMuted dark:text-lawfirm-textDarkMuted text-[12px] font-normal leading-relaxed">Menjembatani strategi pendanaan modal ventura serta kepatuhan hukum untuk IPO perusahaan teknologi global.</p>
+                        </div>
+                    </div>
+                    <!-- Partner 7 -->
+                    <div class="bg-lawfirm-lightCard dark:bg-white/[0.03] border border-slate-300 dark:border-white/[0.08] p-6 group hover:border-lawfirm-gold/50 transition-all duration-300 shadow-sm flex flex-col items-center text-center">
+                        <div class="w-24 h-24 rounded-full mb-6 bg-gradient-to-br from-lawfirm-sapphireMed to-lawfirm-sapphireDark border-2 border-lawfirm-gold flex items-center justify-center text-lawfirm-gold font-serif text-xl font-medium tracking-wider group-hover:scale-105 transition-all select-none">
+                            YP
+                        </div>
+                        <div class="flex-grow">
+                            <h3 class="font-serif text-base text-lawfirm-textLightMain dark:text-lawfirm-textDarkMain font-semibold tracking-wide">Yolanda Paramita, LL.B.</h3>
+                            <p data-lang="team-r7" class="text-lawfirm-gold text-[9px] uppercase tracking-[0.2em] font-bold mt-2 mb-4">Of Counsel – Maritim & Energi</p>
+                            <p data-lang="team-d7" class="text-lawfirm-textLightMuted dark:text-lawfirm-textDarkMuted text-[12px] font-normal leading-relaxed">Fokus pada legislasi hukum maritim internasional, kontrak aliansi strategis minyak bumi, dan komoditas energi baru.</p>
+                        </div>
+                    </div>
+                    <!-- Partner 8 -->
+                    <div class="bg-lawfirm-lightCard dark:bg-white/[0.03] border border-slate-300 dark:border-white/[0.08] p-6 group hover:border-lawfirm-gold/50 transition-all duration-300 shadow-sm flex flex-col items-center text-center">
+                        <div class="w-24 h-24 rounded-full mb-6 bg-gradient-to-br from-lawfirm-sapphireMed to-lawfirm-sapphireDark border-2 border-lawfirm-gold flex items-center justify-center text-lawfirm-gold font-serif text-xl font-medium tracking-wider group-hover:scale-105 transition-all select-none">
+                            RM
+                        </div>
+                        <div class="flex-grow">
+                            <h3 class="font-serif text-base text-lawfirm-textLightMain dark:text-lawfirm-textDarkMain font-semibold tracking-wide">Renaya Maharani, LL.M.</h3>
+                            <p data-lang="team-r8" class="text-lawfirm-gold text-[9px] uppercase tracking-[0.2em] font-bold mt-2 mb-4">Partner – Kekayaan Intelektual</p>
+                            <p data-lang="team-d8" class="text-lawfirm-textLightMuted dark:text-lawfirm-textDarkMuted text-[12px] font-normal leading-relaxed">Melindungi portofolio paten, hak cipta konglomerasi multi-nasional, dan penyelesaian sengketa teknologi tinggi.</p>
+                        </div>
+                    </div>
+                    <!-- Partner 9 -->
+                    <div class="bg-lawfirm-lightCard dark:bg-white/[0.03] border border-slate-300 dark:border-white/[0.08] p-6 group hover:border-lawfirm-gold/50 transition-all duration-300 shadow-sm flex flex-col items-center text-center">
+                        <div class="w-24 h-24 rounded-full mb-6 bg-gradient-to-br from-lawfirm-sapphireMed to-lawfirm-sapphireDark border-2 border-lawfirm-gold flex items-center justify-center text-lawfirm-gold font-serif text-xl font-medium tracking-wider group-hover:scale-105 transition-all select-none">
+                            CNK
+                        </div>
+                        <div class="flex-grow">
+                            <h3 class="font-serif text-base text-lawfirm-textLightMain dark:text-lawfirm-textDarkMain font-semibold tracking-wide">Chindy Nurrahma Kustiana, J.D.</h3>
+                            <p data-lang="team-r9" class="text-lawfirm-gold text-[9px] uppercase tracking-[0.2em] font-bold mt-2 mb-4">Foreign Legal Consultant</p>
+                            <p data-lang="team-d9" class="text-lawfirm-textLightMuted dark:text-lawfirm-textDarkMuted text-[12px] font-normal leading-relaxed">Konsultan hukum korporasi eksternal khusus untuk kepatuhan regulasi pasar modal barat dan Uni Eropa.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- KEMITRAAN -->
+        <section id="partnership" class="py-24 md:py-32 border-t border-slate-200 dark:border-white/[0.05] bg-slate-100/40 dark:bg-white/[0.01]">
+            <div class="max-w-6xl mx-auto px-6">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
+                    <div class="lg:col-span-6 space-y-6">
+                        <div class="flex items-center space-x-3">
+                            <div class="w-4 h-[1.5px] bg-lawfirm-gold"></div>
+                            <span data-lang="partner-tag" class="text-[10px] uppercase tracking-[0.3em] text-lawfirm-gold font-bold">Kolaborasi Strategis</span>
+                        </div>
+                        <h2 data-lang="partner-title" class="font-serif text-2xl sm:text-3xl text-lawfirm-textLightMain dark:text-lawfirm-textDarkMain font-normal leading-snug tracking-wide">Aliansi & Jaringan Korporasi Global</h2>
+                        <p data-lang="partner-desc" class="text-lawfirm-textLightMuted dark:text-lawfirm-textDarkMuted text-[13px] font-normal leading-relaxed tracking-wide">
+                            Kami percaya bahwa perlinderung hukum terbaik lahir dari integrasi ekosistem global. One Justitia aktif membangun kemitraan dengan firma hukum internasional, lembaga penjamin aset, dan penasihat keuangan papan atas untuk memitigasi risiko di berbagai yurisdiksi keuangan utama dunia.
+                        </p>
+                        <div class="pt-3">
+                            <a href="#kontak" data-lang="partner-btn" class="inline-block border-2 border-lawfirm-gold text-lawfirm-gold hover:bg-lawfirm-gold hover:text-lawfirm-sapphireDark px-7 py-3.5 text-[11px] uppercase tracking-[0.2em] font-bold transition-all duration-300">
+                                Ajukan Aliansi Strategis
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="lg:col-span-6 grid grid-cols-2 gap-5 relative">
+                        <div class="p-8 border border-slate-300 dark:border-white/[0.08] bg-lawfirm-lightCard dark:bg-white/[0.03] text-center shadow-sm group hover:border-lawfirm-gold/40 transition-all">
+                            <p class="font-serif text-3xl text-lawfirm-gold font-semibold">25+</p>
+                            <p data-lang="p-stat1" class="text-[11px] uppercase tracking-wider text-lawfirm-textLightMain dark:text-lawfirm-textDarkMain mt-2.5 font-bold">Firma Mitra Global</p>
+                        </div>
+                        <div class="p-8 border border-slate-300 dark:border-white/[0.08] bg-lawfirm-lightCard dark:bg-white/[0.03] text-center shadow-sm group hover:border-lawfirm-gold/40 transition-all">
+                            <p class="font-serif text-3xl text-lawfirm-gold font-semibold">12</p>
+                            <p data-lang="p-stat2" class="text-[11px] uppercase tracking-wider text-lawfirm-textLightMain dark:text-lawfirm-textDarkMain mt-2.5 font-bold">Yurisdiksi Aktif</p>
+                        </div>
+                        
+                        <div class="col-span-2 border border-slate-300 dark:border-white/[0.08] bg-lawfirm-lightCard dark:bg-slate-900/40 p-6 flex flex-col items-center justify-center min-h-[140px]">
+                            <svg class="w-full max-w-[320px] h-16 text-lawfirm-gold/40 dark:text-lawfirm-gold/30" viewBox="0 0 200 60" fill="none" xmlns="http://www.w3.org/2000/svg" stroke="currentColor" stroke-width="1">
+                                <circle cx="30" cy="30" r="3" fill="currentColor"/>
+                                <circle cx="80" cy="15" r="2" fill="currentColor"/>
+                                <circle cx="120" cy="45" r="3.5" fill="currentColor"/>
+                                <circle cx="170" cy="25" r="2.5" fill="currentColor"/>
+                                <path d="M30 30 L80 15 M80 15 L120 45 M120 45 L170 25 M30 30 L120 45" stroke-dasharray="2 2"/>
+                            </svg>
+                            <span data-lang="p-connectivity" class="text-[10px] uppercase tracking-[0.2em] text-lawfirm-gold font-bold mt-2">Sistem Konektivitas Hukum Multi-Yurisdiksi</span>
+                        </div>
+                        
+                        <div class="p-8 border border-slate-300 dark:border-white/[0.08] bg-lawfirm-lightCard dark:bg-white/[0.03] text-center shadow-sm group hover:border-lawfirm-gold/40 transition-all">
+                            <p class="font-serif text-3xl text-lawfirm-gold font-semibold">B2B</p>
+                            <p data-lang="p-stat3" class="text-[11px] uppercase tracking-wider text-lawfirm-textLightMain dark:text-lawfirm-textDarkMain mt-2.5 font-bold">Proteksi Eksklusif</p>
+                        </div>
+                        <div class="p-8 border border-slate-300 dark:border-white/[0.08] bg-lawfirm-lightCard dark:bg-white/[0.03] text-center shadow-sm group hover:border-lawfirm-gold/40 transition-all">
+                            <p class="font-serif text-3xl text-lawfirm-gold font-semibold">100%</p>
+                            <p data-lang="p-stat4" class="text-[11px] uppercase tracking-wider text-lawfirm-textLightMain dark:text-lawfirm-textDarkMain mt-2.5 font-bold">Kerahasiaan Terikat</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECURE CHANNELS & BOOKING -->
+        <section id="kontak" class="py-24 md:py-32 border-t border-slate-200 dark:border-white/[0.05]">
+            <div class="max-w-6xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-20 items-start">
+                
+                <div class="lg:col-span-5 space-y-6 lg:sticky lg:top-32">
+                    <div class="flex items-center space-x-3">
+                        <div class="w-4 h-[1.5px] bg-lawfirm-gold"></div>
+                        <span data-lang="contact-tag" class="text-[10px] uppercase tracking-[0.3em] text-lawfirm-gold font-bold">Alur Komunikasi</span>
+                    </div>
+                    <h2 data-lang="contact-title" class="font-serif text-2xl sm:text-3xl text-lawfirm-textLightMain dark:text-lawfirm-textDarkMain font-normal leading-snug tracking-wide transition-colors duration-300">Mulai Diskusi Hukum Yang Terlindungi</h2>
+                    <p data-lang="contact-desc" class="text-lawfirm-textLightMuted dark:text-lawfirm-textDarkMuted text-[13px] font-normal leading-relaxed tracking-wide pt-2 transition-colors duration-300">
+                        Setiap komunikasi awal terikat secara sah dalam jaminan <i>Attorney-Client Privilege</i>. Pertemuan tatap muka dilakukan eksklusif berdasarkan konfirmasi jadwal terlebih dahulu.
+                    </p>
+                    <div class="text-[11px] space-y-5 text-lawfirm-textLightMain dark:text-lawfirm-textDarkMain pt-8 font-bold tracking-widest uppercase transition-colors duration-300">
+                        <p class="flex items-center"><i class="fa-solid fa-location-dot text-lawfirm-gold mr-4 text-sm"></i> Pacific Century Place, SCBD, Jakarta</p>
+                        <p class="flex items-center"><i class="fa-solid fa-envelope text-lawfirm-gold mr-4 text-sm"></i> contact@onejustitia.com</p>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-7 bg-lawfirm-lightCard dark:bg-white/[0.02] border border-slate-300 dark:border-white/[0.08] p-8 sm:p-12 backdrop-blur-md shadow-lg transition-colors duration-300 rounded-sm">
+                    <form class="space-y-9 text-xs">
+                        <div>
+                            <label data-lang="form-label1" class="block text-[11px] uppercase tracking-widest text-lawfirm-gold font-bold mb-3.5">Nama Pemohon / Entitas Bisnis *</label>
+                            <input type="text" required class="w-full bg-transparent border-b-2 border-slate-300 dark:border-white/20 py-3.5 text-lawfirm-textLightMain dark:text-lawfirm-textDarkMain focus:outline-none focus:border-lawfirm-gold transition-colors duration-300 rounded-none font-medium placeholder-slate-400 dark:placeholder-slate-500" placeholder="John Doe / PT Maju Bersama">
+                        </div>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-9">
+                            <div>
+                                <label data-lang="form-label2" class="block text-[11px] uppercase tracking-widest text-lawfirm-gold font-bold mb-3.5">Alamat Email Resmi *</label>
+                                <input type="email" required class="w-full bg-transparent border-b-2 border-slate-300 dark:border-white/20 py-3.5 text-lawfirm-textLightMain dark:text-lawfirm-textDarkMain focus:outline-none focus:border-lawfirm-gold transition-colors duration-300 rounded-none font-medium placeholder-slate-400 dark:placeholder-slate-500" placeholder="name@company.com">
+                            </div>
+                            <div>
+                                <label data-lang="form-label3" class="block text-[11px] uppercase tracking-widest text-lawfirm-gold font-bold mb-3.5">Saluran Telepon Proteksi *</label>
+                                <input type="tel" required class="w-full bg-transparent border-b-2 border-slate-300 dark:border-white/20 py-3.5 text-lawfirm-textLightMain dark:text-lawfirm-textDarkMain focus:outline-none focus:border-lawfirm-gold transition-colors duration-300 rounded-none font-medium placeholder-slate-400 dark:placeholder-slate-500" placeholder="+62...">
+                            </div>
+                        </div>
+                        <div>
+                            <label data-lang="form-label4" class="block text-[11px] uppercase tracking-widest text-lawfirm-gold font-bold mb-3.5">Kategori Yuridis</label>
+                            <select id="form-select" class="w-full bg-transparent border-b-2 border-slate-300 dark:border-white/20 py-3.5 text-lawfirm-textLightMain dark:text-lawfirm-textDarkMain focus:outline-none focus:border-lawfirm-gold transition-colors duration-300 rounded-none font-medium cursor-pointer">
+                                <option class="bg-lawfirm-lightBg dark:bg-lawfirm-sapphireDark text-lawfirm-textLightMain dark:text-lawfirm-textDarkMain" value="corp">Hukum Korporasi &amp; MA</option>
+                                <option class="bg-lawfirm-lightBg dark:bg-lawfirm-sapphireDark text-lawfirm-textLightMain dark:text-white" value="arb">Arbitrase Internasional</option>
+                                <option class="bg-lawfirm-lightBg dark:bg-lawfirm-sapphireDark text-lawfirm-textLightMain dark:text-white" value="asset">Manajemen &amp; Proteksi Aset</option>
+                                <option class="bg-lawfirm-lightBg dark:bg-lawfirm-sapphireDark text-lawfirm-textLightMain dark:text-white" value="disc">Lainnya / Bersifat Diskret</option>
+                            </select>
+                        </div>
+                        <div class="pt-8">
+                            <button type="submit" data-lang="form-submit" class="w-full bg-gradient-to-r from-lawfirm-gold to-lawfirm-goldLight text-lawfirm-sapphireDark font-bold py-4 text-[11px] uppercase tracking-[0.25em] hover:opacity-90 hover:scale-[1.01] transition-all duration-300 shadow-md">
+                                Ajukan Sesi Konsultasi Privat
+                            </button>
+                        </div>
+                    </form>
+                </div>
+
+            </div>
+        </section>
+
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="bg-slate-200/60 dark:bg-lawfirm-sapphireDark text-lawfirm-textLightMuted dark:text-lawfirm-textDarkMuted text-[10px] py-16 border-t border-slate-300 dark:border-white/[0.05] tracking-wide transition-colors duration-300">
+        <div class="max-w-6xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-8">
+            <div class="text-center sm:text-left flex items-center gap-4">
+                 <div class="w-7 h-7 border border-lawfirm-gold/50 flex items-center justify-center font-serif text-xs">
+                    <span class="font-bold text-lawfirm-gold">1J</span>
+                </div>
+                <div>
+                    <p class="font-serif tracking-[0.2em] text-lawfirm-textLightMain dark:text-lawfirm-textDarkMain text-xs font-bold transition-colors duration-300">ONE JUSTITIA</p>
+                    <p class="text-[9px] text-lawfirm-gold tracking-[0.3em] uppercase font-bold mt-1">Corporate &amp; Capital Counsel</p>
+                </div>
+            </div>
+            <div class="text-center sm:text-right space-y-1.5 font-medium max-w-md">
+                <p data-lang="footer-copy" class="text-slate-700 dark:text-slate-400">&copy; 2026 ONE JUSTITIA LAW FIRM. Hak Cipta Dilindungi.</p>
+                <p data-lang="footer-disclaimer" class="text-slate-500 dark:text-slate-500 transition-colors duration-300 leading-relaxed text-[9px]">Konten dalam situs ini ditujukan murni sebagai informasi umum, bukan pembentuk ikatan penasihat resmi.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- INTERACTIVE JAVASCRIPT LOGIC -->
+    <script>
+        // DATA BAHASA (INDONESIA & INGGRIS)
+        const translations = {
+            id: {
+                "nav-expertise": "Keahlian",
+                "nav-team": "Tim Kami",
+                "nav-partnership": "Kemitraan",
+                "nav-contact": "Kontak",
+                "nav-consult": "Privat Konsultasi",
+                "nav-session": "Jadwalkan Sesi",
+                "menu-text": "Menu",
+                "menu-close": "Tutup",
+                "hero-tag": "Counsel of Record",
+                "hero-title": 'Navigasi Hukum Presisi Tinggi Untuk <span class="italic text-lawfirm-gold font-medium font-sans">Corporate & Capital</span> Global.',
+                "hero-desc": "One Justitia menggabungkan ketajaman analisis hukum kontemporer dengan komitmen kerahasiaan mutlak untuk melindungi setiap langkah bisnis dan portofolio aset berharga Anda.",
+                "hero-btn": "Jadwalkan Konsultasi Eksklusif",
+                "practice-tag": "Fokus Sektoral",
+                "practice-title": "Bidang Keahlian Utama & Penghargaan",
+                "practice-h1": "Hukum Korporasi & M&A",
+                "practice-p1": "Pendampingan restrukturisasi usaha, transaksi lintas batas, kepatuhan pasar modal, serta perlindungan tata kelola direksi.",
+                "practice-h2": "Arbitrase Internasional",
+                "practice-p2": "Resolusi sengketa dagang multi-yurisdiksi berskala besar melalui forum arbitrase dunia dengan perlindungan privasi yang ketat.",
+                "practice-h3": "Manajemen & Proteksi Aset",
+                "practice-p3": "Perencanaan suksesi kepemilikan bisnis keluarga, pembentukan instrumen proteksi kekayaan, serta mitigasi risiko hukum pasar keuangan.",
+                "award-tag": "Prestasi Terpilih:",
+                "award-c1": "Top Tier Firm M&A – Asia Legal Awards 2025",
+                "award-c2": "Menangani Restrukturisasi Korporat Senilai $1.2B (2024)",
+                "award-a1": "Firma Arbitrase Terbaik – Indonesia Law Awards 2024",
+                "award-a2": "94% Kesuksesan Penyelesaian Klaim Transnasional di SIAC",
+                "award-w1": "Wealth Management Advisory of the Year 2025",
+                "award-w2": "Melindungi &gt;$3B Total Aset Korporat & Family Office",
+                "team-tag": "Struktur Dewan Hukum",
+                "team-title": "Penasihat & Partner Utama",
+                "team-r1": "Senior Managing Partner",
+                "team-d1": "Alumni Harvard Law School dengan pengalaman 25 tahun mengomandoi kasus sengketa komersial bernilai tinggi.",
+                "team-r2": "Senior Partner – Arbitrase",
+                "team-d2": "Spesialisasi mutlak pada penyelesaian klaim investasi transnasional dan negosiasi konfidensial internasional.",
+                "team-r3": "Penasihat Regulasi",
+                "team-d3": "Penasihat regulasi pasar modal dan perbankan, membantu restrukturisasi pendanaan ekuitas korporat global.",
+                "team-r4": "International Counsel",
+                "team-d4": "Pakar hukum transaksi lintas batas (M&A) dengan spesialisasi kepatuhan korporasi di pasar Asia-Pasifik.",
+                "team-r5": "Partner – Restrukturisasi & Pajak",
+                "team-d5": "Ahli dalam manajemen risiko perpajakan korporasi berskala besar serta kepailitan lintas yurisdiksi.",
+                "team-r6": "Senior Capital Advisor",
+                "team-d6": "Menjembatani strategi pendanaan modal ventura serta kepatuhan hukum untuk IPO perusahaan teknologi global.",
+                "team-r7": "Of Counsel – Maritim & Energi",
+                "team-d7": "Fokus pada legislasi hukum maritim internasional, kontrak aliansi strategis minyak bumi, dan komoditas energi baru.",
+                "team-r8": "Partner – Kekayaan Intelektual",
+                "team-d8": "Melindungi portofolio paten, hak cipta konglomerasi multi-nasional, dan penyelesaian sengketa teknologi tinggi.",
+                "team-r9": "Foreign Legal Consultant",
+                "team-d9": "Konsultan hukum korporasi eksternal khusus untuk kepatuhan regulasi pasar modal barat dan Uni Eropa.",
+                "partner-tag": "Kolaborasi Strategis",
+                "partner-title": "Aliansi & Jaringan Korporasi Global",
+                "partner-desc": "Kami percaya bahwa perlindungan hukum terbaik lahir dari integrasi ekosistem global. One Justitia aktif membangun kemitraan dengan firma hukum internasional, lembaga penjamin aset, dan penasihat keuangan papan atas untuk memitigasi risiko di berbagai yurisdiksi keuangan utama dunia.",
+                "partner-btn": "Ajukan Aliansi Strategis",
+                "p-stat1": "Firma Mitra Global",
+                "p-stat2": "Yurisdiksi Aktif",
+                "p-stat3": "Proteksi Eksklusif",
+                "p-stat4": "Kerahasiaan Terikat",
+                "p-connectivity": "Sistem Konektivitas Hukum Multi-Yurisdiksi",
+                "contact-tag": "Alur Komunikasi",
+                "contact-title": "Mulai Diskusi Hukum Yang Terlindungi",
+                "contact-desc": "Setiap komunikasi awal terikat secara sah dalam jaminan Attorney-Client Privilege. Pertemuan tatap muka dilakukan eksklusif berdasarkan konfirmasi jadwal terlebih dahulu.",
+                "form-label1": "Nama Pemohon / Entitas Bisnis *",
+                "form-label2": "Alamat Email Resmi *",
+                "form-label3": "Saluran Telepon Proteksi *",
+                "form-label4": "Kategori Yuridis",
+                "form-submit": "Ajukan Sesi Konsultasi Privat",
+                "footer-copy": "&copy; 2026 ONE JUSTITIA LAW FIRM. Hak Cipta Dilindungi.",
+                "footer-disclaimer": "Konten dalam situs ini ditujukan murni sebagai informasi umum, bukan pembentuk ikatan penasihat resmi.",
+                "select-options": [
+                    {text: "Hukum Korporasi & MA", value: "corp"},
+                    {text: "Arbitrase Internasional", value: "arb"},
+                    {text: "Manajemen & Proteksi Aset", value: "asset"},
+                    {text: "Lainnya / Bersifat Diskret", value: "disc"}
+                ]
+            },
+            en: {
+                "nav-expertise": "Expertise",
+                "nav-team": "Our Team",
+                "nav-partnership": "Partnership",
+                "nav-contact": "Contact",
+                "nav-consult": "Private Counsel",
+                "nav-session": "Book a Session",
+                "menu-text": "Menu",
+                "menu-close": "Close",
+                "hero-tag": "Counsel of Record",
+                "hero-title": 'High-Precision Legal Advisory For Global <span class="italic text-lawfirm-gold font-medium font-sans">Corporate & Capital</span>.',
+                "hero-desc": "One Justitia combines contemporary legal acumen with an absolute commitment to confidentiality, safeguarding your enterprise maneuvers and premium asset portfolios.",
+                "hero-btn": "Schedule Exclusive Consultation",
+                "practice-tag": "Sectoral Focus",
+                "practice-title": "Core Practice Areas & Accolades",
+                "practice-h1": "Corporate Law & M&A",
+                "practice-p1": "Advising on corporate restructuring, cross-border transactions, capital markets compliance, and board governance protection.",
+                "practice-h2": "International Arbitration",
+                "practice-p2": "Resolving high-stakes, multi-jurisdictional commercial disputes through world arbitration forums with stringent privacy safeguards.",
+                "practice-h3": "Asset Management & Protection",
+                "practice-p3": "Structuring family office successions, wealth protection mechanisms, and legal risk mitigation in global financial markets.",
+                "award-tag": "Selected Accolades:",
+                "award-c1": "Top Tier Firm M&A – Asia Legal Awards 2025",
+                "award-c2": "Advised on Corporate Restructuring Valued at $1.2B (2024)",
+                "award-a1": "Best Arbitration Firm – Indonesia Law Awards 2024",
+                "award-a2": "94% Success Rate in Transnational Claims Resolution at SIAC",
+                "award-w1": "Wealth Management Advisory of the Year 2025",
+                "award-w2": "Securing &gt;$3B Total Corporate & Family Office Assets",
+                "team-tag": "Legal Board Structure",
+                "team-title": "Advisors & Key Partners",
+                "team-r1": "Senior Managing Partner",
+                "team-d1": "Harvard Law School alumnus with 25 years of experience leading high-profile commercial dispute resolutions.",
+                "team-r2": "Senior Partner – Arbitration",
+                "team-d2": "Absolute specialization in transnational investment claims and confidential international negotiations.",
+                "team-r3": "Regulatory Counsel",
+                "team-d3": "Advisor on capital markets and banking regulatory affairs, orchestrating global corporate equity financing restructuring.",
+                "team-r4": "International Counsel",
+                "team-d4": "Expert in cross-border transactions (M&A) specializing in corporate compliance across Asia-Pacific markets.",
+                "team-r5": "Partner – Restructuring & Tax",
+                "team-d5": "Expert in high-scale corporate tax risk management and cross-jurisdictional insolvency.",
+                "team-r6": "Senior Capital Advisor",
+                "team-d6": "Bridging venture capital funding strategies and legal compliance for global technology enterprise IPOs.",
+                "team-r7": "Of Counsel – Maritime & Energy",
+                "team-d7": "Focused on international maritime legislation, strategic petroleum alliance contracts, and new energy commodities.",
+                "team-r8": "Partner – Intellectual Property",
+                "team-d8": "Protecting patent and copyright portfolios for multinational conglomerates and resolving high-tech disputes.",
+                "team-r9": "Foreign Legal Consultant",
+                "team-d9": "External corporate legal consultant specialized in Western and European Union capital markets regulatory compliance.",
+                "partner-tag": "Strategic Collaboration",
+                "partner-title": "Global Corporate Alliance & Networks",
+                "partner-desc": "We believe the highest level of legal protection originates from a globally integrated ecosystem. One Justitia actively expands partnerships with international law firms, prime asset custodians, and elite financial advisors to mitigate risks across major global financial jurisdictions.",
+                "partner-btn": "Propose Strategic Alliance",
+                "p-stat1": "Global Partner Firms",
+                "p-stat2": "Active Jurisdictions",
+                "p-stat3": "Exclusive B2B Protection",
+                "p-stat4": "Bound Confidentiality",
+                "p-connectivity": "Multi-Jurisdictional Legal Connectivity System",
+                "contact-tag": "Communication Flow",
+                "contact-title": "Initiate Bound Legal Discussion",
+                "contact-desc": "All preliminary communications are strictly legally bound by Attorney-Client Privilege. In-person meetings are conducted exclusively upon prior schedule confirmation.",
+                "form-label1": "Applicant Name / Business Entity *",
+                "form-label2": "Official Email Address *",
+                "form-label3": "Secure Phone Line *",
+                "form-label4": "Legal Category",
+                "form-submit": "Request Private Consultation",
+                "footer-copy": "&copy; 2026 ONE JUSTITIA LAW FIRM. All Rights Reserved.",
+                "footer-disclaimer": "The content on this site is purely for general information purposes and does not construct a formal advisory relationship.",
+                "select-options": [
+                    {text: "Corporate Law & M&A", value: "corp"},
+                    {text: "International Arbitration", value: "arb"},
+                    {text: "Asset Management & Protection", value: "asset"},
+                    {text: "Other / Discretionary Matters", value: "disc"}
+                ]
+            }
+        };
+
+        // 1. LANGUAGE SWITCHER LOGIC
+        let currentLang = localStorage.getItem('lang') || 'id';
+        const langToggleBtn = document.getElementById('lang-toggle');
+        const langToggleMobileBtn = document.getElementById('lang-toggle-mobile');
+
+        function applyLanguage(lang) {
+            currentLang = lang;
+            localStorage.setItem('lang', lang);
+            
+            const nextLangText = lang === 'id' ? 'EN' : 'ID';
+            langToggleBtn.textContent = nextLangText;
+            langToggleMobileBtn.textContent = nextLangText;
+
+            document.querySelectorAll('[data-lang]').forEach(element => {
+                const key = element.getAttribute('data-lang');
+                if (translations[lang][key]) {
+                    element.innerHTML = translations[lang][key];
+                }
+            });
+
+            document.getElementById('hero-title').innerHTML = translations[lang]['hero-title'];
+
+            const selectElement = document.getElementById('form-select');
+            if (selectElement) {
+                selectElement.innerHTML = '';
+                translations[lang]['select-options'].forEach(opt => {
+                    const option = document.createElement('option');
+                    option.className = "bg-lawfirm-lightBg dark:bg-lawfirm-sapphireDark text-lawfirm-textLightMain dark:text-white";
+                    option.value = opt.value;
+                    option.textContent = opt.text;
+                    selectElement.appendChild(option);
+                });
+            }
+
+            const mobileMenu = document.getElementById('mobile-menu');
+            const menuTextSpan = document.getElementById('menu-text-span');
+            if (mobileMenu && menuTextSpan) {
+                if (mobileMenu.classList.contains('hidden')) {
+                    menuTextSpan.textContent = translations[lang]['menu-text'];
+                } else {
+                    menuTextSpan.textContent = translations[lang]['menu-close'];
+                }
+            }
+        }
+
+        langToggleBtn.addEventListener('click', () => {
+            applyLanguage(currentLang === 'id' ? 'en' : 'id');
+        });
+        langToggleMobileBtn.addEventListener('click', () => {
+            applyLanguage(currentLang === 'id' ? 'en' : 'id');
+        });
+
+        applyLanguage(currentLang);
+
+
+        // 2. MOBILE MENU LOGIC
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuTextSpan = document.getElementById('menu-text-span');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            const icon = menuBtn.querySelector('i');
+            
+            if(mobileMenu.classList.contains('hidden')) {
+                menuTextSpan.textContent = translations[currentLang]['menu-text'];
+                icon.className = 'fa-solid fa-bars text-lawfirm-gold text-[10px]';
+            } else {
+                menuTextSpan.textContent = translations[currentLang]['menu-close'];
+                icon.className = 'fa-solid fa-xmark text-lawfirm-gold text-[10px]';
+            }
+        });
+
+        const mobileLinks = mobileMenu.querySelectorAll('a');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                menuTextSpan.textContent = translations[currentLang]['menu-text'];
+                menuBtn.querySelector('i').className = 'fa-solid fa-bars text-lawfirm-gold text-[10px]';
+            });
+        });
+
+
+        // 3. LIGHT / DARK MODE LOGIC
+        const themeToggleBtn = document.getElementById('theme-toggle');
+        const themeToggleMobileBtn = document.getElementById('theme-toggle-mobile');
+        const themeIcon = document.getElementById('theme-icon');
+        const themeIconMobile = document.getElementById('theme-icon-mobile');
+        const htmlElement = document.documentElement;
+
+        function updateThemeIcons() {
+            if (htmlElement.classList.contains('dark')) {
+                themeIcon.className = 'fa-solid fa-sun';
+                themeIconMobile.className = 'fa-solid fa-sun';
+            } else {
+                themeIcon.className = 'fa-solid fa-moon';
+                themeIconMobile.className = 'fa-solid fa-moon';
+            }
+        }
+
+        function toggleTheme() {
+            if (htmlElement.classList.contains('dark')) {
+                htmlElement.classList.remove('dark');
+                localStorage.setItem('theme', 'light');
+            } else {
+                htmlElement.classList.add('dark');
+                localStorage.setItem('theme', 'dark');
+            }
+            updateThemeIcons();
+        }
+
+        const savedTheme = localStorage.getItem('theme');
+        if (savedTheme === 'light') {
+            htmlElement.classList.remove('dark');
+        } else {
+            htmlElement.classList.add('dark');
+        }
+        updateThemeIcons();
+
+        themeToggleBtn.addEventListener('click', toggleTheme);
+        themeToggleMobileBtn.addEventListener('click', toggleTheme);
+
+
+        // 4. SCROLL PROGRESS BAR LOGIC
+        window.addEventListener('scroll', () => {
+            const winScroll = document.body.scrollTop || document.documentElement.scrollTop;
+            const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            const scrolled = (winScroll / height) * 100;
+            document.getElementById('scroll-progress').style.width = scrolled + "%";
+        });
+    </script>
+</body>
+</html>
